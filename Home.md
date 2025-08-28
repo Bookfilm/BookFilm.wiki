@@ -27,10 +27,9 @@ Github: yohig
 | Maria Soledad Scarlata | Desarrollador | scarlatamarias@gmail.com | mariasoledadscarlata |  21967307  |
 
 ## Instalación de xampp,login, vista del usuario
-
-**link Anabella: [wordpress - Ana](https://drive.google.com/drive/folders/14IeBLENXis3W2Qy8G4L51WyOGSQauGqF?usp=sharing)**
-**link Claudia: [wordpress-clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing)**  
-**link María Soledad:**  
-**link Nadia:**  
-**link Gabi:**
+- Link Anabella: [wordpress-Ana](https://drive.google.com/drive/folders/14IeBLENXis3W2Qy8G4L51WyOGSQauGqF?usp=sharing)
+- Link Claudia: [wordpress-clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
+- Link Soledad:
+- Link Nadia:  
+- Link Gabi:
 
