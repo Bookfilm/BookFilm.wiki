@@ -1,4 +1,5 @@
-## Bienvenido a la Wiki del proyecto “BookMatch” donde haremos un registro de todas las actividades, documentación, políticas de seguridad, ciberseguridad,  y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
+## BookMatch
+Bienvenido a la Wiki del proyecto “BookMatch” donde haremos un registro de todas las actividades, documentación, políticas de seguridad, ciberseguridad,  y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
 
 ## Descripción del Proyecto 📚
 BookMatch es una página web donde cada usuario registrará sus datos, contraseña y podrá subir los datos de cada libro que tenga creando un registro personal y a su vez podrá seleccionar otros libros de otros usuarios y pretender hacer "match" para obtener un préstamo, lo cual concertará una cita para entregar el libro.
