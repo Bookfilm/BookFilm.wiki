@@ -2,7 +2,7 @@
 Bienvenido a la Wiki del proyecto “BookMatch” donde haremos un registro de todas las actividades, documentación, políticas de seguridad, ciberseguridad,  y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
 
 ## Descripción del Proyecto 📚
-BookMatch es una página web donde cada usuario registrará sus datos, contraseña y podrá subir los datos de cada libro que tenga creando un registro personal y a su vez podrá seleccionar otros libros de otros usuarios y pretender hacer "match" para obtener un préstamo, lo cual concertará una cita para entregar el libro.
+BookMatch es una página web donde cada usuario registrará sus datos, contraseña y subir los datos de cada libro que tenga creando un registro personal y a su vez podrá seleccionar otros libros de otros usuarios y pretender hacer "match" para obtener un préstamo, lo cual concertará una cita para entregar el libro.
 
 
 ## Fundamentación🔈
@@ -29,7 +29,7 @@ Github: yohig
 ## Instalación de xampp,login, vista del usuario
 - Link Anabella: [wordpress-Ana](https://drive.google.com/drive/folders/14IeBLENXis3W2Qy8G4L51WyOGSQauGqF?usp=sharing)
 - Link Claudia: [wordpress-clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
-- Link Soledad:
+- Link Soledad:[wordpress-sole](https://1drv.ms/f/c/b862b5487b7b6678/EoW-GAKTdbVMqf1krJm5R2sBDNRMlgnajeCaQ9JGP_81kg?e=UZZQu9)
 - Link Nadia:  
 - Link Gabi:
 
