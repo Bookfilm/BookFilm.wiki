@@ -27,9 +27,9 @@ Github: yohig
 | Maria Soledad Scarlata | Desarrollador | scarlatamarias@gmail.com | mariasoledadscarlata |  21967307  |
 
 ## Instalación de xampp,login, vista del usuario
-- Link Anabella: [wordpress-Ana](https://drive.google.com/drive/folders/14IeBLENXis3W2Qy8G4L51WyOGSQauGqF?usp=sharing)
-- Link Claudia: [wordpress-clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
-- Link Soledad:[wordpress-sole](https://1drv.ms/f/c/b862b5487b7b6678/EoW-GAKTdbVMqf1krJm5R2sBDNRMlgnajeCaQ9JGP_81kg?e=UZZQu9)
-- Link Nadia:  
-- Link Gabi:[wordpress-Gabi](https://drive.google.com/drive/folders/1W2_3TSH8VKIl3JbumPXEjy-uEf2ZYdLr?usp=drive_link)
+- Link Anabella: [Wordpress | Ana](https://drive.google.com/drive/folders/14IeBLENXis3W2Qy8G4L51WyOGSQauGqF?usp=sharing)
+- Link Claudia: [Wordpress | Clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
+- Link Soledad:[Wordpress | Sole](https://1drv.ms/f/c/b862b5487b7b6678/EoW-GAKTdbVMqf1krJm5R2sBDNRMlgnajeCaQ9JGP_81kg?e=UZZQu9)
+- Link Nadia: [Wordpress | Nadia](https://drive.google.com/drive/folders/1IErVCYI6ijQPU3H5xn5CBWbS1icyMAxL?usp=sharing)
+- Link Gabi: [Wordpress | Gabi](https://drive.google.com/drive/folders/1W2_3TSH8VKIl3JbumPXEjy-uEf2ZYdLr?usp=drive_link)
 
