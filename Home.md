@@ -29,7 +29,7 @@ Github: yohig
 ## Instalación de xampp,login, vista del usuario
 - Link Anabella: [Wordpress | Ana](https://docs.google.com/document/d/1EqRHboidNBSYqACcoVzyYRvsYwJKa-6ypbDrxNBonTA/edit?usp=drivesdk)
 - Link Claudia: [Wordpress | Clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
-- Link Soledad:[Wordpress | Sole](https://1drv.ms/f/c/b862b5487b7b6678/EoW-GAKTdbVMqf1krJm5R2sBDNRMlgnajeCaQ9JGP_81kg?e=UZZQu9)
+- Link Soledad:[Wordpress | Sole](https://docs.google.com/document/d/1mCCl0DZCOS4Cze1clkstxqWRf4l1L0kZF3bzjaMLer0/edit?usp=drivesdk)
 - Link Nadia: [Wordpress | Nadia](https://docs.google.com/document/d/1pQZaStqv3ZFU1T_GOPCUuP2PbxFQhlmOpqazVT25EVw/edit?usp=drivesdk)
 - Link Gabi: [Wordpress | Gabi](https://docs.google.com/document/d/1VhohGi9N1x-KaBYTlxj9R7lklI-w3SOhzJo_qToCZfs/edit?usp=drivesdk)
 
