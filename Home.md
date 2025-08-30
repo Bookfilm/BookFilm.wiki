@@ -31,5 +31,5 @@ Github: yohig
 - Link Claudia: [Wordpress | Clau](https://drive.google.com/drive/folders/1eFO5scBjAunEde8IuMr2Sl0bqyVr2oNi?usp=sharing) 
 - Link Soledad:[Wordpress | Sole](https://1drv.ms/f/c/b862b5487b7b6678/EoW-GAKTdbVMqf1krJm5R2sBDNRMlgnajeCaQ9JGP_81kg?e=UZZQu9)
 - Link Nadia: [Wordpress | Nadia](https://docs.google.com/document/d/1pQZaStqv3ZFU1T_GOPCUuP2PbxFQhlmOpqazVT25EVw/edit?usp=drivesdk)
-- Link Gabi: [Wordpress | Gabi](https://drive.google.com/drive/folders/1W2_3TSH8VKIl3JbumPXEjy-uEf2ZYdLr?usp=drive_link)
+- Link Gabi: [Wordpress | Gabi](https://docs.google.com/document/d/1VhohGi9N1x-KaBYTlxj9R7lklI-w3SOhzJo_qToCZfs/edit?usp=drivesdk)
 
