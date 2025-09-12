@@ -1,12 +1,11 @@
-## BookMatch
-Bienvenido a la Wiki del proyecto “BookMatch” donde haremos un registro de todas las actividades, documentación, políticas de seguridad, ciberseguridad,  y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
+## BookFilm
+Bienvenido a la Wiki del proyecto **“BookFilm”** donde haremos un registro de todas las actividades, documentación, tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
 
 ## Descripción del Proyecto 📚
-BookMatch es una página web donde cada usuario registrará sus datos, contraseña y subir los datos de cada libro que tenga creando un registro personal y a su vez podrá seleccionar otros libros de otros usuarios y pretender hacer "match" para obtener un préstamo, lo cual concertará una cita para entregar el libro.
-
+**BookFilm** es una empresa dedicada a transformar la industria editorial a través de la tecnología. Nuestra misión es proporcionar soluciones innovadoras que ayuden a las librerías a adaptarse al entorno digital, aumentar su alcance y mejorar su eficiencia. Creemos que la lectura es un pilar fundamental de la sociedad y que, al facilitar el acceso a libros nuevos y usados, podemos contribuir a una cultura más lectora y sostenible.
 
 ## Fundamentación🔈
-Una vez adquirido el libro el usuario no obtiene otro rédito del mismo, para adquirir uno nuevo genera una nueva inversión y desde el punto de vista ambiental el impacto que se produce por la escasa reutilización del mismo.
+**BookFilm** es una empresa dedicada a hacer paginas web para librerías buscando ayudar a la promoción y distribución de libros, con un enfoque especial en la sostenibilidad y la accesibilidad a la lectura. Nuestro objetivo es reducir el impacto ambiental de la industria editorial al fomentar la reutilización de libros y proporcionar soluciones económicas y sostenibles para los amantes de la lectura una vez adquirido el libro el usuario no obtiene otro rédito del mismo, para adquirir uno nuevo genera una nueva inversión y desde el punto de vista ambiental el impacto que se produce por la escasa reutilización del mismo.
 
 ## Integrantes y Roles👥
 Oyente:
@@ -32,4 +31,3 @@ Github: yohig
 - Link Soledad:[Wordpress | Sole](https://docs.google.com/document/d/1mCCl0DZCOS4Cze1clkstxqWRf4l1L0kZF3bzjaMLer0/edit?usp=drivesdk)
 - Link Nadia: [Wordpress | Nadia](https://docs.google.com/document/d/1pQZaStqv3ZFU1T_GOPCUuP2PbxFQhlmOpqazVT25EVw/edit?usp=drivesdk)
 - Link Gabi: [Wordpress | Gabi](https://docs.google.com/document/d/1VhohGi9N1x-KaBYTlxj9R7lklI-w3SOhzJo_qToCZfs/edit?usp=drivesdk)
-
