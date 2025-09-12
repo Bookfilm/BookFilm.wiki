@@ -13,7 +13,7 @@ Gabriel Pavon Molina [gabipavonmolina@gmail.com](mailto:gabipavonmolina@gmail.co
 GitHub: gavipavon01
 
 Aprobada:
-Contenidos: Yohana Eugenia Grosso [yohi.grosso@gmail.com](mailto:yohi.grosso@gmail.com)
+Yohana Eugenia Grosso [yohi.grosso@gmail.com](mailto:yohi.grosso@gmail.com)
 Github: yohig
 
 | Nombre | Rol | Correo | Github | DNI |
