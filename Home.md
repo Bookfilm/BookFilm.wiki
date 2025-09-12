@@ -12,7 +12,7 @@ Oyente:
 Gabriel Pavon Molina [gabipavonmolina@gmail.com](mailto:gabipavonmolina@gmail.com)
 GitHub: gavipavon01
 
-Aprobada SGC:
+Aprobada:
 Contenidos: Yohana Eugenia Grosso [yohi.grosso@gmail.com](mailto:yohi.grosso@gmail.com)
 Github: yohig
 
