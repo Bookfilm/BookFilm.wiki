@@ -1,4 +1,4 @@
- # Sprints 01 ##
+ # Sprints 01
  ## Integrantes:
    * Claudia
    * Ana
@@ -9,8 +9,8 @@
 
  ### Daily N° 1 | 10 de septiembre de 2025 | Documentación Claudia.
 
-   *Asistencia: Completa.
-   *Objetivo: Definir contenido Wordpress.
-   *Resumen: En el meet realizado en Discord se comprobó que todos tengan descargado correctamente Wordpress.
+  * **Asistencia:** Completa.
+  * **Objetivo:** Definir contenido Wordpress.
+  * **Resumen:** En el meet realizado en Discord se comprobó que todos tengan descargado correctamente Wordpress.
 
 ### Daily 2°
