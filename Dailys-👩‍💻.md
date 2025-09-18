@@ -31,6 +31,15 @@ Gabi | Integrantes del equipo
 
 **Daily 3° | Martes 16/09 | 16:00hs  | Documentación: Claudia**
 
-* **Asistencia: completa** 
+* **Asistencia: Nadia | Claudia | Ana** 
 * **Objetivo:** Revisar actividad de sprint 1, realizar CV.
 * **Resumen:** Se trabajó en Wordpress, se realizaron los CV para adjuntar a la página candidata requerida de "Integrantes del Equipo".
+
+***
+
+
+**Daily 3° | Miercoles 17/09 | 16:00hs  | Documentación: Ana**
+
+* **Asistencia: completa** 
+* **Objetivo:** Completar la pagina
+* **Resumen:** Se nos presento el problema de que se callo el dominio entonces no pudimos trabajar.
