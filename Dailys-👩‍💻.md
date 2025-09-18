@@ -6,6 +6,8 @@
    * Sole
    * Gabi
 
+***
+
 **Daily 1°: Miércoles 03/09 | 20:30 | Documentación: Claudia** 
 
 * **Asistencia:** Completa. 
@@ -14,15 +16,21 @@
 
 ***
 
-**Daily 2° | Viernes 14/09 | 16:00hs  | Documentación: Ana**
+**Daily 2° | Domingo 14/09 | 16:00hs  | Documentación: Ana**
 
 * **Asistencia: completa** 
 * **Objetivo:** Revisar actividad de sprint 1
 * **Resumen:** Dividimos que cada integrante haga una pagina para no pisarnos mientras se editaba
 Ana | Home
-Nadia | Tecnologia
+Nadia | Tecnología
 Claudia | Contacto
-Soledad | Presentacion
+Soledad | Presentación
 Gabi | Integrantes del equipo
 
 ***
+
+**Daily 3° | Martes 16/09 | 16:00hs  | Documentación: Claudia**
+
+* **Asistencia: completa** 
+* **Objetivo:** Revisar actividad de sprint 1, realizar CV.
+* **Resumen:** Se trabajó en Wordpress, se realizaron los CV para adjuntar a la página candidata requerida de "Integrantes del Equipo".
