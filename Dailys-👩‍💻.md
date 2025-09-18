@@ -1,5 +1,5 @@
  # Sprints 01
- ## Integrantes:
+ ### Integrantes:
    * Claudia
    * Ana
    * Nadia
