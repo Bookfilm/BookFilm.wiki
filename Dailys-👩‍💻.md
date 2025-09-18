@@ -16,8 +16,6 @@
 
 ***
 
-**Daily 2° | Domingo 14/09 | 16:00hs  | Documentación: Ana**
-
 * **Asistencia: completa** 
 * **Objetivo:** Revisar actividad de sprint 1
 * **Resumen:** Dividimos que cada integrante haga una pagina para no pisarnos mientras se editaba
@@ -41,5 +39,13 @@ Gabi | Integrantes del equipo
 **Daily 3° | Miercoles 17/09 | 16:00hs  | Documentación: Ana**
 
 * **Asistencia: completa** 
-* **Objetivo:** Completar la pagina
-* **Resumen:** Se nos presento el problema de que se callo el dominio entonces no pudimos trabajar.
+* **Objetivo:** Completar la página
+* **Resumen:** Se nos presentó el problema de que se cayó el dominio entonces no pudimos trabajar.
+
+***
+
+**Daily 4°: Jueves 18/09 | 20:30 | Documentación: Claudia** 
+
+* **Asistencia:** Sole | Ana | Nadia | Claudia. 
+* **Objetivo:**  Retomar la actividades para el Sprint 1.
+* **Resumen:** Recuperamos el dominio en la página y retomamos la actividad del Sprint 1,con mejoras y actualizaciones de datos.
