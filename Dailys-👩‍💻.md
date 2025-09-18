@@ -8,13 +8,15 @@
 
 ***
 
-**Daily 1°: Miércoles 03/09 | 20:30 | Documentación: Claudia** 
+**Daily 1°: Miércoles 10/09 | 20:30 | Documentación: Claudia** 
 
 * **Asistencia:** Completa. 
 * **Objetivo:** Definir contenido Wordpress.  
 * **Resumen:** En el meet realizado en Discord se comprobó que todos tengan descargado correctamente Wordpress.
 
 ***
+
+**Daily 2°: Domingo 14/09 | 20:30 | Documentación: Ana** 
 
 * **Asistencia: completa** 
 * **Objetivo:** Revisar actividad de sprint 1
@@ -36,7 +38,7 @@ Gabi | Integrantes del equipo
 ***
 
 
-**Daily 3° | Miercoles 17/09 | 16:00hs  | Documentación: Ana**
+**Daily 3° | Miércoles 17/09 | 16:00hs  | Documentación: Ana**
 
 * **Asistencia: completa** 
 * **Objetivo:** Completar la página
