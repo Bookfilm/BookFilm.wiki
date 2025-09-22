@@ -1,4 +1,4 @@
- #### Integrantes:
+Integrantes:
    * Claudia
    * Ana
    * Nadia
