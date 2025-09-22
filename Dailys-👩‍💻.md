@@ -51,3 +51,9 @@ Gabi | Integrantes del equipo
 * **Asistencia:** Sole | Ana | Nadia | Claudia. 
 * **Objetivo:**  Retomar la actividades para el Sprint 1.
 * **Resumen:** Recuperamos el dominio en la página y retomamos la actividad del Sprint 1,con mejoras y actualizaciones de datos.
+
+**Daily 5°: Viernes 19/09 | 20:30 | Documentación: Claudia** 
+
+* **Asistencia Completa** 
+* **Objetivo:**  Retomar la actividades para el Sprint 1.
+* **Resumen:** Terminamos los CV, se nos cayó el servidor
