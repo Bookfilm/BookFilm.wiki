@@ -58,3 +58,12 @@ Gabi | Integrantes del equipo
 * **Asistencia Completa** 
 * **Objetivo:**  Retomar la actividades para el Sprint 1.
 * **Resumen:** Terminamos los CV, se nos cayó el servidor
+[ Ad](https://github.com/Bookfilm/BookFilm/wiki/_new?wiki%5Bname%5D=_Footer)
+
+***
+
+**Daily 6°: Viernes 26/09 | 19:00 | Documentación: Claudia
+
+* **Asistencia:** Sole | Ana | Nadia | Claudia. 
+* **Objetivo:** Actividades para el Sprint 2.
+* **Resumen:** Reparto de tareas para el Sprint 2 "Contenido Técnico y Finalización". Entrega 09/10/2025
