@@ -62,7 +62,7 @@ Gabi | Integrantes del equipo
 
 ***
 
-**Daily 6°: Viernes 26/09 | 19:00 | Documentación: Claudia
+**Daily 6°: Viernes 26/09 | 19:00 | Documentación: Claudia**
 
 * **Asistencia:** Sole | Ana | Nadia | Claudia. 
 * **Objetivo:** Actividades para el Sprint 2.
