@@ -67,3 +67,11 @@ Gabi | Integrantes del equipo
 * **Asistencia:** Sole | Ana | Nadia | Claudia. 
 * **Objetivo:** Actividades para el Sprint 2.
 * **Resumen:** Reparto de tareas para el Sprint 2 "Contenido Técnico y Finalización". Entrega 09/10/2025
+
+***
+
+**Daily 7°: lunes 06/10 | 22:48 | Documentación: Nadia**
+
+* **Asistencia:** Ana | Nadia | Claudia. 
+* **Objetivo:** trabajar en el Sprint 2.
+* **Resumen:** hoy nos encargamos de controlar toda la pagina y subir los productos. Entrega 09/10/2025
