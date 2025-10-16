@@ -14,17 +14,12 @@ Oyente:
 Gabriel Pavon Molina [gabipavonmolina@gmail.com](mailto:gabipavonmolina@gmail.com)
 GitHub: gavipavon01
 
-Aprobada:
-Yohana Eugenia Grosso [yohi.grosso@gmail.com](mailto:yohi.grosso@gmail.com)
-Github: yohig
-
 | Nombre | Rol | Correo | Github | DNI |
 | :---- | :---- | :---- | :---- | :---- |
 | Anabella Lujan Medrano | Scrum Master  | Analujan761@gmail.com | Anaabella  | 46717059 |
 | Nadia Anahí Zambón | Desarrollador | Nadianahi.20@gmail.com | Nadiazambon | 32589779  |
 | Claudia Del Pilar Farias  | Desarrollador | claudiafarias1881@gmail.com | Claudiafarias2022 |  28432825  |
 | Gabriel Agustin Pavon Molina | Oyente | gabi.pavonmolina@gmail.com | gabipavon01 |  43273165  |
-| Yohana Eugenia Grosso  | Desarrollador | yohi.grosso@gmail.com | yohigf | 33061552 |
 | Maria Soledad Scarlata | Desarrollador | scarlatamarias@gmail.com | mariasoledadscarlata |  21967307  |
 
 ## Instalación de xampp,login, vista del usuario
