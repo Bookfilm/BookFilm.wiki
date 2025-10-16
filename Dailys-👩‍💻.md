@@ -83,3 +83,11 @@ Gabi | Integrantes del equipo
 * **Asistencia:** Ana | Nadia | Claudia. 
 * **Objetivo:** entrega del Sprint 2.
 * **Resumen:** Se realizo correcciones de toda la pagina para realizar la entrega del sprint 2°
+
+***
+
+Daily 9°: miercoles 10/15| 22:48 | Documentación: Soledad**
+
+* **Asistencia: Ana | Nadia| Claudia | Soledad
+* **Objetivo: entrega del ABP poster
+* **Resumen: terminando el ABP para realizar el poster .
