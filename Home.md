@@ -2,10 +2,12 @@
 Bienvenido a la Wiki del proyecto **BookFilm** donde haremos un registro de todas las actividades, documentación, tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
 
 ## Descripción del Proyecto 📚
-**BookFilm** es una empresa dedicada a transformar la industria editorial a través de la tecnología. Nuestra misión es proporcionar soluciones innovadoras que ayuden a las librerías a adaptarse al entorno digital, aumentar su alcance y mejorar su eficiencia. Creemos que la lectura es un pilar fundamental de la sociedad y que, al facilitar el acceso a libros nuevos y usados, podemos contribuir a una cultura más lectora y sostenible.
+**BookFilm** es una empresa dedicada a transformar la industria editorial a través de la tecnología. Nuestra misión es proporcionar soluciones innovadoras que ayuden a las librerías a adaptarse al entorno digital, aumentar su alcance y mejorar su eficiencia. 
 
 ## Fundamentación🔈
-**BookFilm** es una empresa dedicada a hacer paginas web para librerías buscando ayudar a la promoción y distribución de libros, con un enfoque especial en la sostenibilidad y la accesibilidad a la lectura. Nuestro objetivo es reducir el impacto ambiental de la industria editorial al fomentar la reutilización de libros y proporcionar soluciones económicas y sostenibles para los amantes de la lectura una vez adquirido el libro el usuario no obtiene otro rédito del mismo, para adquirir uno nuevo genera una nueva inversión y desde el punto de vista ambiental el impacto que se produce por la escasa reutilización del mismo.
+**BookFilm** es una empresa dedicada a hacer páginas web para librerías buscando ayudar a la promoción y distribución de libros, con un enfoque especial en la sostenibilidad y la accesibilidad a la lectura. 
+En síntesis, BookFilm se fundamenta en la búsqueda de una solución digital innovadora y profesional que responda a necesidades reales de los comercios que quieran crecer.
+
 
 ## Integrantes y Roles👥
 Oyente:
