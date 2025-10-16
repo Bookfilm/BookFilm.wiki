@@ -76,6 +76,8 @@ Gabi | Integrantes del equipo
 * **Objetivo:** trabajar en el Sprint 2.
 * **Resumen:** hoy nos encargamos de controlar toda la pagina y subir los productos. Entrega 09/10/2025
 
+***
+
 **Daily 8°: lunes 09/10 | 22:48 | Documentación: Nadia**
 
 * **Asistencia:** Ana | Nadia | Claudia. 
