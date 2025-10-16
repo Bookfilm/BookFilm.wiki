@@ -7,8 +7,6 @@ Integrantes:
 
  ## Sprints 01
 
-***
-
 **Daily 1°: Miércoles 10/09 | 20:30 | Documentación: Claudia** 
 
 * **Asistencia:** Completa. 
@@ -61,6 +59,8 @@ Gabi | Integrantes del equipo
 [ Ad](https://github.com/Bookfilm/BookFilm/wiki/_new?wiki%5Bname%5D=_Footer)
 
 ***
+
+ ## Sprints 02
 
 **Daily 6°: Viernes 26/09 | 19:00 | Documentación: Claudia**
 
