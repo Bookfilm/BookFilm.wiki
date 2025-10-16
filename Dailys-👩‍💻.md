@@ -70,7 +70,7 @@ Gabi | Integrantes del equipo
 
 ***
 
-**Daily 7°: lunes 06/10 | 22:48 | Documentación: Nadia**
+**Daily 7°: 06/10 | 22:48 | Documentación: Nadia**
 
 * **Asistencia:** Ana | Nadia | Claudia. 
 * **Objetivo:** trabajar en el Sprint 2.
