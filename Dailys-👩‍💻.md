@@ -3,7 +3,7 @@ Integrantes:
    * Ana
    * Nadia
    * Sole
-   * Gabi
+   * Gabi (oyente)
 
  ## Sprints 01
 
