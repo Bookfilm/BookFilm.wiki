@@ -55,7 +55,7 @@ Gabi | Integrantes del equipo
 
 * **Asistencia Completa** 
 * **Objetivo:**  Retomar la actividades para el Sprint 1.
-* **Resumen:** Terminamos los CV, se nos cayó el servidor
+* **Resumen:** Terminamos los CV, se nos cayó el servidor.
 [ Ad](https://github.com/Bookfilm/BookFilm/wiki/_new?wiki%5Bname%5D=_Footer)
 
 ***
@@ -73,21 +73,28 @@ Gabi | Integrantes del equipo
 **Daily 7°: 06/10 | 15:00hs | Documentación: Nadia**
 
 * **Asistencia:** Ana | Nadia | Claudia. 
-* **Objetivo:** trabajar en el Sprint 2.
-* **Resumen:** hoy nos encargamos de controlar toda la pagina y subir los productos. Entrega 09/10/2025
+* **Objetivo:** Trabajar en el Sprint 2.
+* **Resumen:** Hoy nos encargamos de controlar toda la página y subir los productos. Entrega 09/10/2025
 
 ***
 
-**Daily 8°: lunes 09/10 | 22:48 | Documentación: Nadia**
+**Daily 8°: lunes 09/10 | 19:00hs | Documentación: Nadia**
 
 * **Asistencia:** Ana | Nadia | Claudia. 
-* **Objetivo:** entrega del Sprint 2.
-* **Resumen:** Se realizo correcciones de toda la pagina para realizar la entrega del sprint 2°
+* **Objetivo:** Entrega del Sprint 2.
+* **Resumen:** Se realizó correcciones de toda la página para realizar la entrega del sprint 2°.
 
 ***
 
-Daily 9°: miercoles 10/15| 22:48 | Documentación: Soledad**
+**Daily 9°: miércoles 15/10| 22:48hs | Documentación: Soledad**
 
-* **Asistencia: Ana | Nadia| Claudia | Soledad
-* **Objetivo: entrega del ABP poster
-* **Resumen: terminando el ABP para realizar el poster .
+* **Asistencia:** Ana | Nadia | Claudia | Soledad
+* **Objetivo:** Entrega del ABP póster.
+* **Resumen:** Terminando el ABP para realizar el póster.
+***
+
+**Daily 10°: Sábado 25/10 | 16:00hs | Documentación: Claudia**
+
+* **Asistencia:** Ana | Nadia | Claudia 
+* **Objetivo:** Correcciones del ABP póster.
+* **Resumen:** Correcciones del póster y la página de WordPress después de la devolución en la materia.
